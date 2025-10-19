@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@import "vazir-font/dist/font-face.css";
+
+body {
+  font-family: "Vazir", sans-serif;
+}
